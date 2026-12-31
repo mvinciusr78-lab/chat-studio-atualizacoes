@@ -1,0 +1,11 @@
+{
+  "version": "0.2.14",
+  "notes": "Telegram no visual novo do app de verdade (Telegram 13): barra de abas com Chats, Contatos e Configurações, botões flutuantes, balões com as medidas do app, Modo Escuro no menu e Silenciar/Limpar Histórico na conversa.",
+  "pub_date": "2026-11-15T03:41:52.346Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXNBMHUwdWJ5a0h4ZGhUTnZFb1ZYTG9lN2lBdXBkcTZjOFg5MFdjRGg1Y0JjR3YybFZVRWljellMYis2Q1BabnRsVk9MNkJCbUJOang1WHU4UTZ0RFZXWmV2N1BvT2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzEzODU0CWZpbGU6Q2hhdCBTdHVkaW9fMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKaXNQWG50T2Q4c21JemErRGJmejhlWE11OVNoUlhLVURtM25lYUFhdElOYUE5bEdFblhqZ1ltdzlIMFBSLzU4Umx6SmdXU1JzbkFFR094RWNaZlp5RGc9PQo=",
+      "url": "https://mvinciusr78-lab.github.io/chat-studio-atualizacoes/windows/Chat-Studio_0.2.14_x64-setup.exe"
+    }
+  }
+}

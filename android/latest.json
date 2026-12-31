@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "0.2.18",
+  "notes": "Saíram todos os avisos de simulação: agora as telas usam os textos dos próprios apps, com o aviso de criptografia do WhatsApp.",
+  "publishedAt": "2026-12-31T15:20:40.933Z",
+  "web": {
+    "url": "https://mvinciusr78-lab.github.io/chat-studio-atualizacoes/android/web-0.2.18.zip",
+    "sha256": "9aa2cf64e3a7f1557b15a51ab06f3dd22052fcc9ce93bda654fa38cb326530f1",
+    "size": 1891884,
+    "nativeFingerprint": "8a2fc839f8a9",
+    "signature": "n02B+tFK8xjlOCDpQdljQCcRsgRMdcPp6pgTz8pC41FSu0tA8oudfSRslxzPO7adM/0mjeWSI3ePGfkbjLGkCA=="
+  },
+  "bundles": [
+    {
+      "nativeFingerprint": "7718db340b31",
+      "signature": "n+7XHoRm0BLXvDsiapQHByrll4BO9AcW39VHEKVuMB808uaPTCeB/qWQY393yxvwqBt/CJp+rBaDwuj+w4GOBg=="
+    },
+    {
+      "nativeFingerprint": "8a2fc839f8a9",
+      "signature": "n02B+tFK8xjlOCDpQdljQCcRsgRMdcPp6pgTz8pC41FSu0tA8oudfSRslxzPO7adM/0mjeWSI3ePGfkbjLGkCA=="
+    }
+  ],
+  "apk": {
+    "url": "https://mvinciusr78-lab.github.io/chat-studio-atualizacoes/android/chat-studio-0.2.18.apk",
+    "sha256": "3cc5b773a7b21ee1bf5ff983677e1fa1bc9c08582b3b3e54d0ce406df9f6c945",
+    "size": 14963552,
+    "versionCode": 2018,
+    "nativeFingerprint": "7718db340b31",
+    "signature": "pgTKKbtSm7qakl7xSuIpalpktH1iJmuNB6kZMq589h5P2/koW0d50uFS2SC6QU0yQ5cSvNkRpnoGk1lN5WASBw=="
+  }
+}
